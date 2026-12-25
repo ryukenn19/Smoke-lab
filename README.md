@@ -55,16 +55,3 @@ smoke-lab/
 - New map: add an entry in `src/data/maps.ts`.
 - New agent: add an entry in `src/data/agents.ts`.
 
-## Deploy with Vercel
-
-1. Push the project to GitHub (see below).
-2. Go to https://vercel.com, sign in with GitHub and click Add New, then Project.
-3. Import the repository. Vercel detects Vite automatically (build command `npm run build`, output `dist`).
-4. Click Deploy. You get a public URL when it finishes.
-
-## Upload to GitHub with GitHub Desktop
-
-1. Install GitHub Desktop and sign in.
-2. File, Add local repository, choose the extracted `smoke-lab` folder. If asked, choose Create a repository.
-3. Write a summary such as "Initial commit" and click Commit to main.
-4. Click Publish repository and confirm.
